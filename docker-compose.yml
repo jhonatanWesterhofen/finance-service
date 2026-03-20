@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16
+    container_name: db
+    restart: always
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - todo
+
+  app:
+    image: financial-app:latest
+    container_name: app
+    restart: always
+    ports:
+      - "4141:4141"
+    env_file:
+      - .env
+    depends_on:
+      - db
+    networks:
+      - todo
+
+volumes:
+  postgres_data:
+
+networks:
+  todo:
+    driver: bridge
