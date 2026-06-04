@@ -1,0 +1,5 @@
+bucket = "tfstate-2026-102430295020"
+key = "C:/Users/jhona/OneDrive/Documentos/projetos/finance-api-farget-aws/dev/network/terraform.tfstate"
+region = "us-east-1"
+profile = "tf.mam1-gasparoto"
+dynamodb_table = "tflock-tfstate-2026-102430295020"

@@ -15,6 +15,7 @@ services:
       - todo
 
   app:
+    build: .
     image: financial-app:latest
     container_name: app
     restart: always

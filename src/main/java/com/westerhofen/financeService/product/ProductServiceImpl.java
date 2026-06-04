@@ -18,6 +18,9 @@ public class ProductServiceImpl implements ProductService {
                 .price(product.getPrice())
                 .build();
 
+        List<Product> newProduct = List.of();
+
+
         return productRepository.save(entity);
     }
 
